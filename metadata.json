@@ -1,0 +1,6 @@
+{
+  "name": "Herbalife Connect — Independent Member Portal",
+  "description": "An independent member event booking, qualification tracking, payment verification, and help desk portal with English and Bengali support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
